@@ -1,0 +1,30 @@
+[
+    {
+        "postId": 1,
+        "id": 1,
+        "name": "Света",
+        "email": "не указан",
+        "body": "Красиво"
+    },
+    {
+        "postId": 1,
+        "id": 2,
+        "name": "Валера",
+        "email": "123123@sydney.com",
+        "body": "Интерестно"
+    },
+    {
+        "postId": 2,
+        "id": 3,
+        "name": "Никита",
+        "email": "Nikita@garfield.biz",
+        "body": "О, Аркадий"
+    },
+    {
+        "postId": 2,
+        "id": 4,
+        "name": "Никита",
+        "email": "Nikita@garfield.biz",
+        "body": "Я тоже свой пост сделал"
+    }
+]
